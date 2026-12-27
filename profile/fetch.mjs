@@ -48,7 +48,7 @@ do {
         repositories(first: 100, after: $cursor, ownerAffiliations: OWNER, isFork: false, privacy: PUBLIC) {
           totalCount
           pageInfo { hasNextPage endCursor }
-          nodes { stargazerCount languages(first: 20) { edges { size node { name } } } }
+          nodes { name stargazerCount languages(first: 20) { edges { size node { name } } } }
         }
       }
     }`,
@@ -62,6 +62,8 @@ do {
 
 const languages = {};
 for (const repo of repos) {
+  // The profile repo holds this card generator, so it is not counted.
+  if (repo.name.toLowerCase() === username.toLowerCase()) continue;
   for (const { size, node } of repo.languages.edges) languages[node.name] = (languages[node.name] ?? 0) + size;
 }
 
