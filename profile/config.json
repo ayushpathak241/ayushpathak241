@@ -1,0 +1,43 @@
+{
+  "username": "ayushpathak241",
+  "name": "AYUSH",
+  "role": "AI & ML developer who builds tested, deployed software",
+  "location": "Pune, India",
+  "avatarCrop": { "left": 298, "top": 168, "size": 298 },
+  "about": [
+    { "message": "looking for an AI/ML or backend internship", "date": "today" },
+    { "message": "shipped a portfolio you can chat with", "date": "Dec 2026" },
+    { "message": "earned IBM DevOps certificate", "date": "Oct 2026" },
+    { "message": "started B.Tech CSE (AI & ML) at VIT Pune", "date": "2024" }
+  ],
+  "stack": [
+    { "name": "Python", "icon": "python" },
+    { "name": "SQL", "icon": "database" },
+    { "name": "C", "icon": "c" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "TypeScript", "icon": "typescript" },
+    { "name": "FastAPI", "icon": "fastapi" },
+    { "name": "Next.js", "icon": "nextdotjs" },
+    { "name": "React", "icon": "react" },
+    { "name": "scikit-learn", "icon": "scikitlearn" },
+    { "name": "Pandas", "icon": "pandas" },
+    { "name": "NumPy", "icon": "numpy" },
+    { "name": "MySQL", "icon": "mysql" },
+    { "name": "SQLite", "icon": "sqlite" },
+    { "name": "AWS", "icon": "cloud" },
+    { "name": "Docker", "icon": "docker" },
+    { "name": "Git", "icon": "git" }
+  ],
+  "projects": [
+    { "name": "scamshield", "link": "https://github.com/ayushpathak241/scamshield", "description": "Scam e-mail and link analyzer with verdicts in three languages.", "language": "Python", "tags": ["FastAPI", "scikit-learn", "MySQL"] },
+    { "name": "goalpulse", "link": "https://github.com/ayushpathak241/goalpulse", "description": "Daily planner that classifies task intent and reports focus drift.", "language": "Python", "tags": ["scikit-learn", "SQLite"] },
+    { "name": "response", "link": "https://dev.d3ptjwzgm7v85b.amplifyapp.com/", "description": "Disaster response platform on AWS, built by a team of four.", "language": "TypeScript", "tags": ["AWS", "Docker", "PostgreSQL"] },
+    { "name": "portfolio", "link": "https://github.com/ayushpathak241/portfolio", "description": "A portfolio you can chat with, answered by AI from my resume.", "language": "TypeScript", "tags": ["Next.js", "Gemini"] }
+  ],
+  "links": [
+    { "label": "Portfolio", "icon": "globe", "url": "https://ayushh-pathak.vercel.app" },
+    { "label": "GitHub", "icon": "github", "url": "https://github.com/ayushpathak241" },
+    { "label": "LinkedIn", "icon": "linkedin", "url": "https://www.linkedin.com/in/ayushpathak241/" },
+    { "label": "Email", "icon": "mail", "url": "mailto:ayush.p1622@gmail.com" }
+  ]
+}

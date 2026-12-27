@@ -1,27 +1,45 @@
-# Ayush Pathak
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/header-dark.svg"><img src="profile/cards/header-light.svg" width="100%" alt="AYUSH: AI &amp; ML developer who builds tested, deployed software, Pune, India"></picture>
+</p>
 
-**AI & ML Developer** · Pune, India
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img src="profile/cards/about-light.svg" width="100%" alt="About: looking for an AI/ML or backend internship (today); shipped a portfolio you can chat with (Dec 2026); earned IBM DevOps certificate (Oct 2026); started B.Tech CSE (AI &amp; ML) at VIT Pune (2024)"></picture>
+</p>
 
-Third-year B.Tech student in Computer Science (AI & ML) at VIT Pune, graduating in 2028. I build complete, tested and deployed software. Available for an internship in AI/ML, backend, cloud or frontend.
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img src="profile/cards/stack-light.svg" width="100%" alt="Stack: Python, SQL, C, JavaScript, TypeScript, FastAPI, Next.js, React, scikit-learn, Pandas, NumPy, MySQL, SQLite, AWS, Docker, Git"></picture>
+</p>
 
-[Portfolio (ask it anything)](https://ayushh-pathak.vercel.app) · [LinkedIn](https://www.linkedin.com/in/ayushpathak241/)
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stats-dark.svg"><img src="profile/cards/stats-light.svg" width="49%" alt="Sample data. Stats: commits 420, prs 24, issues 9, stars 12, repos 8"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/languages-dark.svg"><img src="profile/cards/languages-light.svg" width="49%" alt="Sample data. Languages: Python 52%, TypeScript 24%, JavaScript 11%, HTML 7%, CSS 4%, Other 2%"></picture>
+</p>
 
-## Projects
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="Sample data. 1158 contributions, current streak 1 days, longest streak 11 days"></picture>
+</p>
 
-- **[ScamShield](https://github.com/ayushpathak241/scamshield)**: scam e-mail and link analyzer that gives a verdict, a risk score and the reasons in English, Hindi and Marathi. Python, FastAPI, MySQL, scikit-learn, Docker.
-- **[GoalPulse](https://github.com/ayushpathak241/goalpulse)**: daily planner that classifies task intent, tracks completion and reports focus drift. Python, scikit-learn, Pandas, SQLite, Docker.
-- **[Response](https://dev.d3ptjwzgm7v85b.amplifyapp.com/)** (team of 4): disaster coordination platform. I deployed it on AWS. AWS, Docker, PostgreSQL, GitHub Actions.
-- **[Portfolio](https://github.com/ayushpathak241/portfolio)**: a portfolio you can chat with. Next.js, TypeScript, Google Gemini.
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-dark.svg"><img src="profile/cards/projects-light.svg" width="100%" alt="Projects"></picture>
+</p>
 
-## Skills
+<p align="center">
+  <a href="https://github.com/ayushpathak241/scamshield"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-1-dark.svg"><img src="profile/cards/project-1-light.svg" width="49%" alt="scamshield: Scam e-mail and link analyzer with verdicts in three languages."></picture></a>
+  <a href="https://github.com/ayushpathak241/goalpulse"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-2-dark.svg"><img src="profile/cards/project-2-light.svg" width="49%" alt="goalpulse: Daily planner that classifies task intent and reports focus drift."></picture></a>
+</p>
 
-- **Languages:** Python, SQL, C, JavaScript
-- **Machine learning:** supervised and unsupervised learning, NLP, scikit-learn, Pandas, NumPy
-- **Backend and data:** FastAPI, REST APIs, MySQL, SQLite
-- **Cloud and tools:** AWS, Docker, Git, GitHub
+<p align="center">
+  <a href="https://dev.d3ptjwzgm7v85b.amplifyapp.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-3-dark.svg"><img src="profile/cards/project-3-light.svg" width="49%" alt="response: Disaster response platform on AWS, built by a team of four."></picture></a>
+  <a href="https://github.com/ayushpathak241/portfolio"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-4-dark.svg"><img src="profile/cards/project-4-light.svg" width="49%" alt="portfolio: A portfolio you can chat with, answered by AI from my resume."></picture></a>
+</p>
 
-## Certifications
+<p align="center">
+  <a href="https://ayushh-pathak.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-1-dark.svg"><img src="profile/cards/link-1-light.svg" width="23%" alt="Portfolio"></picture></a>
+  <a href="https://github.com/ayushpathak241"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-2-dark.svg"><img src="profile/cards/link-2-light.svg" width="23%" alt="GitHub"></picture></a>
+  <a href="https://www.linkedin.com/in/ayushpathak241/"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-3-dark.svg"><img src="profile/cards/link-3-light.svg" width="23%" alt="LinkedIn"></picture></a>
+  <a href="mailto:ayush.p1622@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/link-4-dark.svg"><img src="profile/cards/link-4-light.svg" width="23%" alt="Email"></picture></a>
+</p>
 
-- [IBM DevOps and Software Engineering Professional Certificate](https://coursera.org/share/e3007ff6612ace5687404f761ab4a5a2)
-- [FinTech: Finance Industry Transformation and Regulation (HKUST)](https://coursera.org/share/28a86ba6d3161883ece6689a50c138ab)
-- [Decentralized Finance (Duke University)](https://coursera.org/share/75a4e5779bf0208e9287b5de6cd1c835)
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/footer-dark.svg"><img src="profile/cards/footer-light.svg" width="100%" alt="git push origin main: Everything up-to-date"></picture>
+</p>
